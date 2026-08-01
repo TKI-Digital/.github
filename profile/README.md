@@ -6,7 +6,7 @@
 
 **Excellence in digital infrastructure.**
 
-🌐 [tki.digital](https://tki.digital) · 📍 Texas, USA · 📞 +1 (903) 291-9098
+🌐 [tki.digital](https://tki.digital) · 📍 USA
 
 ---
 
