@@ -14,7 +14,7 @@
 
 ## What we do
 
-TKI Digital defines the structural baseline for digital leaders — unifying high-stakes cloud architecture with precision visual ecosystems.
+TKI Digital designs and runs custom digital infrastructure for digital leaders — unifying high-stakes cloud architecture with precision visual ecosystems.
 
 | | |
 |:---|:---|
