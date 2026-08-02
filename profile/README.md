@@ -6,7 +6,7 @@
 
 **Excellence in digital infrastructure.**
 
-🌐 [tki.digital](https://tki.digital) · 📍 USA
+🌐 [tki.digital](https://tki.digital)
 
 ---
 
@@ -40,8 +40,6 @@ Browse the public insights index at [tki.digital/blog](https://tki.digital/blog)
 ## Get in touch
 
 - 🌐 **Web:** [tki.digital](https://tki.digital)
-- 📍 **Location:** Texas, USA
-- 📞 **Phone:** +1 (903) 291-9098
 - 📧 **Start a project:** [tki.digital/contact](https://tki.digital/contact)
 
 ---
@@ -51,6 +49,6 @@ Browse the public insights index at [tki.digital/blog](https://tki.digital/blog)
 **TKI Digital. The Architecture of Impact.**
 
 *Visual systems · Infrastructure · Strategic counsel.*
-*Texas, USA.*
+*USA.*
 
 </div>
